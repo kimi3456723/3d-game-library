@@ -1,2 +1,2 @@
 # Mini-games
-fully-open-source-3d-game
+Completely open source mini-games
